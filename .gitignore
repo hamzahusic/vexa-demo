@@ -1,0 +1,10 @@
+# Holds a live Vexa API key and an Anthropic key — never commit it.
+# Use .env.example as the template.
+.env
+
+# Generated meeting notes: real meeting content, not source.
+notes_*.json
+
+.venv/
+__pycache__/
+*.pyc
